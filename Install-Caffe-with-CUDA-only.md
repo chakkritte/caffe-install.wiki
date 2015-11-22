@@ -31,8 +31,17 @@
 
 `sudo reboot`
 
-* Installing cuDNN
+### Installing [cuDNN](https://developer.nvidia.com/cudnn)
 
+* Extract file
+
+`tar xf cudnn-7.0-linux-x64-v3.0-prod.tar`
+
+* Copy the library files into CUDA's include and lib folders
+
+`sudo cp cuda/include/cudnn.h /usr/local/cuda-7.5/include`
+
+`sudo cp cuda/lib64/libcudnn* /usr/local/cuda-7.5/lib64`
 
 ***
 
