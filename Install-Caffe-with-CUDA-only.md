@@ -45,7 +45,24 @@
 
 ***
 
-
-
+### Installing [Caffe](https://github.com/BVLC/caffe)
 
 `git clone https://github.com/BVLC/caffe`
+
+`sudo apt-get install libprotobuf-dev libleveldb-dev 
+  libsnappy-dev libopencv-dev libboost-all-dev libhdf5-serial-dev 
+  libgflags-dev libgoogle-glog-dev liblmdb-dev protobuf-compiler 
+  libatlas-base-dev`
+
+`cd ~/caffe/python`
+
+`for req in $(cat requirements.txt); do sudo pip install $req; done`
+
+`cd ~/caffe`
+
+`cp Makefile.config.example Makefile.config`
+ 
+
+`make all`
+
+`make py`
